@@ -16,6 +16,7 @@ public class DQueueDemo1 {
         System.out.println(dq1.pop());
         System.out.println(dq1.pop());
         System.out.println(dq1.pop());
+        // System.out.println(dq1.remove());  NoSuchElementException
         System.out.println(dq1.pop());
         System.out.println(dq1.pop());
 

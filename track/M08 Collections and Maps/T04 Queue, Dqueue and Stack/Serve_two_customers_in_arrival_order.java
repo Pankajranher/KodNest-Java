@@ -12,8 +12,8 @@ class Serve_two_customers_in_arrival_order {
             customers.offer(sc.next());
         }
         // TODO: print the result of two polls
-        System.out.print1n(customers.poll());
-        System.out.print1n(customers.poll());
+        System.out.println(customers.poll());
+        System.out.println(customers.poll());
 
     }
 }

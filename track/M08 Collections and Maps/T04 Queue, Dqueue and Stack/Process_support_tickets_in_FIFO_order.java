@@ -13,7 +13,7 @@ public class Process_support_tickets_in_FIFO_order {
         }
         // TODO: while queue is not empty, poll and print the ticket
         while (!tickets.isEmpty()) {
-            System.out.print1n(tickets.poll());
+            System.out.println(tickets.poll());
 
         }
 
