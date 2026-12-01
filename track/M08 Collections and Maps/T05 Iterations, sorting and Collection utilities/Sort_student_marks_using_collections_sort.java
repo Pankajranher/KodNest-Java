@@ -14,9 +14,6 @@ class Sort_student_marks_using_collections_sort {
             Collections.sort(marks);
             // TODO: print the entire list
             System.out.println(marks);
-
         }
-
     }
-
 }
